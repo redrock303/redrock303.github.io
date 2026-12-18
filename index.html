@@ -33,6 +33,17 @@ ga('send', 'pageview');
 
 </script>
 -->
+<style>
+  .venue { color: #224b8d; }
+  .paper-count { color: #854b39; font-weight: bold; }
+  .news-list { list-style: none; padding: 0; margin: .5em 0 1em; }
+  .news-list li { display: grid; grid-template-columns: 4.8em minmax(0, 1fr); gap: .75em; padding: .4em 0; line-height: 1.45; }
+  .news-list time { color: #53657a; font-variant-numeric: tabular-nums; }
+  .news-list a { text-decoration: underline; text-underline-offset: .15em; }
+  @media (max-width: 480px) {
+    .news-list li { grid-template-columns: 1fr; gap: .1em; }
+  }
+</style>
 </head>
 <body>
 <div id="layout-content" style="margin-top:25px">
@@ -80,53 +91,27 @@ ga('send', 'pageview');
 <a href="pic/others/zk.pdf" target="_blank">CV</a>
 
 <h2>News</h2>
-<ul>
-	<li>
-		[10/2026] Five papers are accepted by NeurIPS 2026, including one first-authored by an undergraduate student (I am the corresponding author) and one selected as a Spotlight. One paper is accepted by IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing.
-	</li>
-	<li>
-		[07/2026] One paper is accepted by ACM Multimedia 2026. One paper is accepted by SIGGRAPH Asia 2026.
-	</li>
-	<li>
-		[06/2026] One paper is accepted by ECCV 2026.
-	</li>
+<ul class="news-list">
+	<li><time datetime="2026-12">12/2026</time><span><span class="paper-count">Two</span> papers are accepted by <span class="venue">AAAI 2027</span>. <span class="paper-count">Three</span> papers are accepted by <span class="venue">ICLR 2027</span>.</span></li>
+	<li><time datetime="2026-10">10/2026</time><span>I chaired the organizing committee for the <a href="https://www.lidar2026shenzhen.com/index.php">10th National LiDAR Conference</a>.</span></li>
+	<li><time datetime="2026-10">10/2026</time><span><span class="paper-count">Six</span> papers are accepted by <span class="venue">NeurIPS 2026</span>, including <span class="paper-count">one</span> first-authored by an undergraduate student (I am the corresponding author) and <span class="paper-count">one</span> selected as a Spotlight. <span class="paper-count">One</span> paper is accepted by <span class="venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</span>.</span></li>
+	<li><time datetime="2026-07">07/2026</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">ACM Multimedia 2026</span>. <span class="paper-count">One</span> paper is accepted by <span class="venue">SIGGRAPH Asia 2026</span>.</span></li>
+	<li><time datetime="2026-06">06/2026</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">ECCV 2026</span>.</span></li>
 </ul>
 <details class="news-archive">
 <summary>Earlier news</summary>
-<ul>
-	<li>
-		[05/2026] One paper has been accepted to ICML 2026, one to an ICML 2026 workshop as an oral presentation, and one to IJCAI 2026.
-	</li>
-	<li>
-		[03/2026] Five papers are accepted by CVPR 2026.
-	</li>
-	<li>
-		[10/2025] One paper is accepted by AAAI 2026.
-	</li>
-	<li>
-		[07/2025] One paper is accepted by BMVC 2025.
-	</li>
-	<li>
-		[05/2025] One paper is accepted by IJCAI 2025. One paper is accepted by ICME 2025.
-	</li>
-	<li>
-		[02/2025] Two papers are accepted by CVPR 2025.
-	</li>
-	<li>
-		[09/2024] One paper is accepted by NeurIPS 2024.
-	</li>
-	<li>
-		[06/2024] One paper is accepted by ECCV 2024.
-	</li>
-	<li>
-		[12/2023] One paper is accepted by TPAMI 2023.
-	</li>
-	<li>
-		[06/2022] Two papers are accepted by CVPR 2022. And one (MAT) is selected in the <b>CVPR 2022 Best Paper Finalists</b>.
-	</li>
-	<li>
-		[1/2021] One paper is accepted by TPAMI 2021.
-	</li>
+<ul class="news-list">
+	<li><time datetime="2026-05">05/2026</time><span><span class="paper-count">One</span> paper has been accepted to <span class="venue">ICML 2026</span>, <span class="paper-count">one</span> to an <span class="venue">ICML 2026 workshop</span> as an oral presentation, and <span class="paper-count">one</span> to <span class="venue">IJCAI 2026</span>.</span></li>
+	<li><time datetime="2026-03">03/2026</time><span><span class="paper-count">Five</span> papers are accepted by <span class="venue">CVPR 2026</span>.</span></li>
+	<li><time datetime="2025-10">10/2025</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">AAAI 2026</span>.</span></li>
+	<li><time datetime="2025-07">07/2025</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">BMVC 2025</span>.</span></li>
+	<li><time datetime="2025-05">05/2025</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">IJCAI 2025</span>. <span class="paper-count">One</span> paper is accepted by <span class="venue">ICME 2025</span>.</span></li>
+	<li><time datetime="2025-02">02/2025</time><span><span class="paper-count">Two</span> papers are accepted by <span class="venue">CVPR 2025</span>.</span></li>
+	<li><time datetime="2024-09">09/2024</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">NeurIPS 2024</span>.</span></li>
+	<li><time datetime="2024-06">06/2024</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">ECCV 2024</span>.</span></li>
+	<li><time datetime="2023-12">12/2023</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">TPAMI 2023</span>.</span></li>
+	<li><time datetime="2022-06">06/2022</time><span><span class="paper-count">Two</span> papers are accepted by <span class="venue">CVPR 2022</span>. And <span class="paper-count">one</span> (MAT) is selected in the <b><span class="venue">CVPR 2022</span> Best Paper Finalists</b>.</span></li>
+	<li><time datetime="2021-01">01/2021</time><span><span class="paper-count">One</span> paper is accepted by <span class="venue">TPAMI 2021</span>.</span></li>
 </ul>
 </details>
 
@@ -138,7 +123,7 @@ ga('send', 'pageview');
 <h2> Selected Publications [<a href="https://scholar.google.com/citations?user=OXCWQz0AAAAJ&hl=en">Google Scholar</a>]</h2>
 
 <p></p>
-	T-PAMI(2), CVPR(11), NeurIPS(7), ICCV(1), ECCV(2), AAAI(1), ICLR(1), IJCAI(3), BMVC(2), ICME(2), ICML(1), ACM MM(1), SIGGRAPH Asia(1), IEEE JSTARS(1).
+	<span class="venue">T-PAMI</span>(<span class="paper-count">2</span>), <span class="venue">CVPR</span>(<span class="paper-count">11</span>), <span class="venue">NeurIPS</span>(<span class="paper-count">8</span>), <span class="venue">ICCV</span>(<span class="paper-count">1</span>), <span class="venue">ECCV</span>(<span class="paper-count">2</span>), <span class="venue">AAAI</span>(<span class="paper-count">3</span>), <span class="venue">ICLR</span>(<span class="paper-count">4</span>), <span class="venue">IJCAI</span>(<span class="paper-count">3</span>), <span class="venue">BMVC</span>(<span class="paper-count">2</span>), <span class="venue">ICME</span>(<span class="paper-count">2</span>), <span class="venue">ICML</span>(<span class="paper-count">1</span>), <span class="venue">ACM MM</span>(<span class="paper-count">1</span>), <span class="venue">SIGGRAPH Asia</span>(<span class="paper-count">1</span>), <span class="venue">IEEE JSTARS</span>(<span class="paper-count">1</span>).
 </p>
 <table id="tbPublications" width="100%" style="border-collapse:separate; border-spacing:0px 10px;">
 	<tbody>
@@ -151,7 +136,7 @@ ga('send', 'pageview');
 				<br>
 				<i><b>Kun Zhou</b>,Xinyu Lin, Zhonghang Liu, Xiaoguang Han, Jiangbo Lu</i>
 				<br>
-				Conference on Neural Information Processing Systems (<b>NeurIPS</b>) 2024
+				Conference on Neural Information Processing Systems (<b class="venue">NeurIPS</b>) 2024
 				<br> 
 			</td>
 		</tr>
@@ -162,7 +147,7 @@ ga('send', 'pageview');
 				<br>
 				<i><b>Kun Zhou</b>,Xinyu Lin, Wenbo Li, Xiaogang Xu, Yuanhao Cai, Zhonghang Liu, Xiaoguang Han, Jiangbo Lu</i>
 				<br>
-				Proceedings of the European Conference on Computer Vision (<b>ECCV</b>) 2024
+				Proceedings of the European Conference on Computer Vision (<b class="venue">ECCV</b>) 2024
 				<br> 
 				[<a href='https://arxiv.org/pdf/2409.01641v1'><b>paper</b></a>|<a href='https://github.com/redrock303/ADF-LLIE'><b>code</b></a>]
 
@@ -195,7 +180,7 @@ ga('send', 'pageview');
 				<br>
 				<i><b>Kun Zhou*</b>, Wenbo Li*, Yi Wang, Tao Hu, Nianjuan Jiang, Xiaoguang Han, Jiangbo Lu</i>
 				<br>
-				IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>) 2023 
+				IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b class="venue">CVPR</b>) 2023 
 				<br>
 				<br>
 				<b>The first general NeRF enhancer</b>.
@@ -211,7 +196,7 @@ ga('send', 'pageview');
 				<br>
 				<i><b>Kun Zhou</b> , Wenbo Li, Xiaoguang Han, Jiangbo Lu</i>
 				<br>
-				IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>) 2023
+				IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b class="venue">CVPR</b>) 2023
 				<br>
 				[<a href='https://arxiv.org/pdf/2203.10291'><b>paper</b></a>]
 			</td>
@@ -223,7 +208,7 @@ ga('send', 'pageview');
 			<br>
 			<i><b>Kun Zhou*</b>, Wenbo Li*, Liying Lu, Xiaoguang Han, Jiangbo Lu</i>
 			<br>
-			IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>) 2022
+			IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b class="venue">CVPR</b>) 2022
 			<br>
 			[<a href='https://arxiv.org/abs/2111.15288'><b>paper</b></a>|<a href='https://github.com/redrock303/Revisiting-Temporal-Alignment-for-Video-Restoration'><b>code</b></a>]  <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/redrock303/Revisiting-Temporal-Alignment-for-Video-Restoration?style=social">
 		</td>
@@ -249,7 +234,7 @@ ga('send', 'pageview');
 			<br>
 			<i><b>Kun Zhou</b>, Xiaoguang Han, Nianjuan Jiang, Kui Jia, Jiangbo Lu</i>
 			<br>
-			International Conference on Computer Vision (<b>ICCV</b>) 2019
+			International Conference on Computer Vision (<b class="venue">ICCV</b>) 2019
 			<br> 
 			[<a href='https://sites.google.com/site/hemletspose/'><b>project</b></a>|<a href='http://openaccess.thecvf.com/content_ICCV_2019/papers/Zhou_HEMlets_Pose_Learning_Part-Centric_Heatmap_Triplets_for_Accurate_3D_Human_ICCV_2019_paper.pdf'><b>paper</b></a>|<a href='https://github.com/redrock303/HEMlets'><b>code</b></a>] <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/redrock303/HEMlets?style=social">
 		</td>
@@ -262,7 +247,7 @@ ga('send', 'pageview');
 			<br>
 			<i>Wenbo Li*, <b>Kun Zhou*</b>, Lu Qi, Liying Lu, Jiangbo Lu, Jiaya Jia</i>
 			<br>
-			Thirty-Sixth AAAI Conference on Artificial Intelligence (<b>AAAI</b>) 2022 (<b>Oral</b>)
+			Thirty-Sixth AAAI Conference on Artificial Intelligence (<b class="venue">AAAI</b>) 2022 (<b>Oral</b>)
 			<br>
 			[<a href='https://arxiv.org/abs/2103.15295'><b>paper</b></a>|<a href='https://github.com/dvlab-research/Simple-SR'><b>code</b></a>]  <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/dvlab-research/Simple-SR?style=social">
 		</td>
@@ -274,7 +259,7 @@ ga('send', 'pageview');
 			<br>
 			<i>Wenbo Li*, <b>Kun Zhou*</b>, Lu Qi, Nianjuan Jiang, Jiangbo Lu, Jiaya Jia</i>
 			<br>
-			Advances in Neural Information Processing Systems (<b>NeurIPS</b>) 2020
+			Advances in Neural Information Processing Systems (<b class="venue">NeurIPS</b>) 2020
 			<br>
 			[<a href='https://arxiv.org/abs/2105.10422'><b>paper</b></a>|<a href='https://github.com/dvlab-research/Simple-SR'><b>code</b></a>]  <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/dvlab-research/Simple-SR?style=social">
 		</td>
@@ -300,7 +285,7 @@ ga('send', 'pageview');
 			<br>
 			<i>Wenbo Li, Zhe Lin, <b>Kun Zhou</b>, Lu Qi, Yi Wang, Jiaya Jia</i>
 			<br>
-			IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>) 2022 (<b>Best Paper Finalists, Oral</b>)
+			IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b class="venue">CVPR</b>) 2022 (<b>Best Paper Finalists, Oral</b>)
 			<br>
 			[<a href='https://arxiv.org/abs/2203.15270'><b>paper</b></a>|<a href='https://github.com/fenglinglwb/MAT'><b>code</b></a>|<a href='https://www.youtube.com/watch?v=9foscNsObMA'><b>Media Report</b></a>|<a href='https://docs.google.com/presentation/d/190LNr2_d384OL92WGgfHwUkRUCpEIECy/edit?usp=sharing&ouid=115198583208219285057&rtpof=true&sd=true'><b>Slides</b></a>|<a href='https://drive.google.com/file/d/1Yjq6wqnA9CGDwGbeba51Sen76HnbaRnw/view?usp=sharing'><b>Poster</b></a>]  <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/fenglinglwb/MAT?style=social">
 		</td>
@@ -389,26 +374,27 @@ ga('send', 'pageview');
 
 <h2><font> Academic Service </font></h2>
 <ul>
-	<b>Conference Program Committee :</b></br>
-    AAAI</br>
-    ICLR Area Chair</br>
+	<b>Area Chair :</b></br>
+    ICLR </br>
 </br>
 
     <b>Journal Reviewer:</b></br>
     IJCV</br>
     TIP</br>
+	TMC</br>
     TSMC</br>
     TVGC</br>
 	ESWA</br>
     </br>
 
     <b>Conference Reviewer:</b></br>
-    NeurIPS</br>
-    CVPR</br>
-    ICCV</br>
-	ECCV</br>
-	ACCV</br>
-	ICME</br>
+    <span class="venue">NeurIPS</span></br>
+    <span class="venue">CVPR</span></br>
+    <span class="venue">ICCV</span></br>
+	<span class="venue">ECCV</span></br>
+	<span class="venue">AAAI</span></br>
+	<span class="venue">ACCV</span></br>
+	<span class="venue">ICME</span></br>
 </ul>
 
 
